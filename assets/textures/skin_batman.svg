@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <rect width="64" height="64" fill="none"/>
+
+  <!-- ================= HEAD BASE (8,0 8x8) ================= -->
+  <g transform="translate(8,0)">
+    <!-- skin base -->
+    <rect width="8" height="8" fill="#d8a878"/>
+    <!-- hairline / hair top of head texture -->
+    <rect width="8" height="1" fill="#15151a"/>
+    <rect x="0" y="1" width="2" height="1" fill="#15151a"/>
+    <rect x="3" y="1" width="2" height="1" fill="#1c1c24"/>
+    <!-- side shading -->
+    <rect x="0" y="2" width="1" height="6" fill="#c49066"/>
+    <rect x="7" y="2" width="1" height="6" fill="#e8bc90"/>
+  </g>
+
+  <!-- ================= HEAD OVERLAY / HAT LAYER (40,0 8x8) ================= -->
+  <g transform="translate(40,0)">
+    <!-- messy textured black hair over top -->
+    <rect x="0" y="0" width="8" height="1" fill="#0d0d12"/>
+    <rect x="0" y="1" width="2" height="1" fill="#16161d"/>
+    <rect x="3" y="1" width="2" height="1" fill="#22222c"/>
+    <rect x="1" y="2" width="1" height="1" fill="#22222c"/>
+    <!-- bandana blindfold across the eyes -->
+    <rect x="0" y="4" width="8" height="2" fill="#0d0d12"/>
+    <rect x="1" y="5" width="2" height="1" fill="#1f1f2a"/>
+    <rect x="5" y="5" width="2" height="1" fill="#1f1f2a"/>
+    <!-- knot hint -->
+    <rect x="7" y="5" width="1" height="2" fill="#000000"/>
+  </g>
+
+  <!-- ================= TORSO BASE (20,20 8x12) front face ================= -->
+  <g transform="translate(20,20)">
+    <!-- black suit jacket -->
+    <rect width="8" height="12" fill="#0d0d12"/>
+    <!-- white dress shirt panel -->
+    <rect x="3" y="0" width="2" height="7" fill="#f2f2f2"/>
+    <!-- suit lapels -->
+    <rect x="2" y="0" width="1" height="5" fill="#000000"/>
+    <rect x="5" y="0" width="1" height="5" fill="#000000"/>
+    <!-- crisp white tie -->
+    <rect x="3" y="1" width="1" height="1" fill="#ffffff"/>
+    <rect x="3" y="2" width="1" height="3" fill="#e8e8e8"/>
+    <rect x="3" y="5" width="1" height="1" fill="#ffffff"/>
+    <!-- jacket buttons shading -->
+    <rect x="6" y="4" width="1" height="1" fill="#1f1f2a"/>
+    <rect x="6" y="7" width="1" height="1" fill="#1f1f2a"/>
+    <!-- bottom shading -->
+    <rect y="11" width="8" height="1" fill="#050508"/>
+  </g>
+
+  <!-- ================= RIGHT ARM BASE (44,20 4x12) front face ================= -->
+  <g transform="translate(44,20)">
+    <!-- black sleeve -->
+    <rect width="4" height="12" fill="#0d0d12"/>
+    <!-- gold wristwatch near the wrist -->
+    <rect y="9" width="4" height="1" fill="#d4af37"/>
+    <rect x="0" y="9" width="1" height="1" fill="#f5d76e"/>
+    <rect x="2" y="9" width="1" height="1" fill="#f5d76e"/>
+  </g>
+
+  <!-- ================= RIGHT LEG BASE (4,20 4x12) front face ================= -->
+  <g transform="translate(4,20)">
+    <!-- black suit trousers -->
+    <rect width="4" height="12" fill="#0d0d12"/>
+    <rect y="11" width="4" height="1" fill="#050508"/>
+  </g>
+
+  <!-- ================= RIGHT LEG OVERLAY (4,36 4x12) front face: white sneaker ================= -->
+  <g transform="translate(4,36)">
+    <!-- layered white sneaker toe -->
+    <rect y="10" width="4" height="2" fill="#f5f5f5"/>
+    <rect y="10" width="4" height="1" fill="#ffffff"/>
+    <rect y="11" width="4" height="1" fill="#dcdcdc"/>
+    <rect x="0" y="11" width="4" height="1" fill="#c9c9c9"/>
+  </g>
+
+  <!-- ================= ARM OVERLAY (44,36 4x12) front face: watch band highlight ================= -->
+  <g transform="translate(44,36)">
+    <rect y="9" width="4" height="1" fill="#f5d76e"/>
+    <rect x="1" y="9" width="2" height="1" fill="#d4af37"/>
+  </g>
+</svg>
